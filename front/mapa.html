@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+     <meta charset="UTF-8">
+     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+     <title>Mapa</title>
+
+     <!-- CSS do Leaflet -->
+     <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+          integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="" />
+
+
+     <link rel="preconnect" href="https://fonts.googleapis.com">
+     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+     <link href="https://fonts.googleapis.com/css2?family=Julius+Sans+One&display=swap" rel="stylesheet">
+     <link rel="stylesheet" href="./css/mapa.css">
+</head>
+
+<body>
+     <div class="tela">
+          <div class="header">
+               <h1>ONCOCARE</h1>
+
+               <a href="./perfil.html" id="img-redirecionar"><img src="./assents/Component 29.png" alt=""></a>
+          </div>
+          <div class="header-hoje">
+               <h2>Para Hoje</h2>
+          </div>
+
+          <div id="corpo">
+               <div>
+                    <input type="text" placeholder="Busque aqui..." id="busca">
+               </div>
+               <div id="map"></div>
+          </div>
+
+          <footer>
+               <a href="./blocoDeNotas.html"><img src="./assents/bloco_de_notas.png" alt="" class="img-icones"
+                         id="img-redirecionar"></a>
+               <a href="./conteudos.html"><img src="./assents/conteudos.png" alt="" class="img-icones"
+                         id="img-redirecionar"></a>
+               <a href="./principal.html"><img src="./assents/Component 13.png" alt="" class="img-icones"
+                    id="img-redirecionar"></a>
+               <img src="./assents/mensagem.png" alt="" class="img-icones">
+               <a href="./agenda.html"><img src="./assents/agenda.png" alt="" class="img-icones"
+                         id="img-redirecionar"></a>
+
+          </footer>
+
+     </div>
+
+
+     <!-- JS do Leaflet -->
+     <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
+          integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+
+     <script src="./js/mapa/mapa.js"></script>
+</body>
+
+</html>
